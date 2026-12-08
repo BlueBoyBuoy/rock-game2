@@ -1,0 +1,7 @@
+[
+ {"capability":"code","source":"artifacts/rock-id-game","outcome":"migrate","status":"done","next_action":"none"},
+ {"capability":"schema/records","source":"lib/db (empty Drizzle schema)","outcome":"none needed","status":"verified","next_action":"none"},
+ {"capability":"auth","source":"none","outcome":"none needed","status":"verified","next_action":"none"},
+ {"capability":"api","source":"api-server /healthz only","outcome":"dropped (unused)","status":"verified","next_action":"none"},
+ {"capability":"mockup-sandbox","source":"Replit design tool","outcome":"platform tooling, not migrated","status":"verified","next_action":"none"}
+]
